@@ -35,3 +35,14 @@ My first git-github sample project!
 - # Dev. John Doe
 
 ![photo](https://img.shield.io/badges/?text=Profile_JOE)
+
+```
+ /index.js
+
+ fetch('https://api.github.com/users/list')
+    .then(res => res.json())
+    .then( data => {
+        console.table(data);
+    })
+
+```
